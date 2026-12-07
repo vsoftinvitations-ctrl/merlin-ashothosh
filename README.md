@@ -1,2 +1,2 @@
-# Merline & Ashuthosh Engagement Invitation
-Digital engagement invitation web application.
+# Merline & Ashuthosh Wedding Invitation
+Digital wedding invitation web application.
